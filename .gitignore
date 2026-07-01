@@ -1,0 +1,8 @@
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/rag_assistant.db
+backend/.env
+frontend/dist/
+*.pyc
+.DS_Store
